@@ -69,3 +69,6 @@ These are **product ideas, not legal advice**. Government rules, fees, portals a
 ```
 
 **Sources:** StartinUP Startup Policy · UP Jansunwai-Samadhan · UP Bhulekh · Startup India Seed Fund Scheme FAQ · UMANG.
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
